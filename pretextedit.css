@@ -1,0 +1,20 @@
+body{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: plum;
+}
+.explain{
+    padding-right: 100px;
+    padding-left: 100px;
+}
+#homebutton{
+    position: absolute;
+    text-align: center;
+    margin-top: 32%;
+    margin-left: 85%;
+    padding: 1%;
+    background-color: purple;
+    border-radius: 100%;
+    color: black;
+}

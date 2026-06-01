@@ -1,0 +1,61 @@
+body{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    background-color: plum;
+}
+.circle-layout{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    margin-top: 60px;
+    margin-left: 35%;
+}
+
+.top-circle{
+    align-self: flex-start;
+}
+
+.bottom-circle{
+    align-self: flex-end;
+    margin-top: 80px;
+}
+
+.circle-group{
+    position: relative;
+    width: 120px;
+    height: 100px;
+}
+
+.circles{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.light{
+    background-color: lightgray;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+}
+
+.dark{
+    background-color: grey;
+    position: absolute;
+    top: 8px;
+    left: -8px;
+    z-index: 1;
+}
+
+.circle-link{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}

@@ -1,0 +1,28 @@
+body{
+    display: flex;
+    background-color: plum;
+    flex-direction: column;
+    text-align: center;
+
+}
+.answer{
+    width: 150px;
+    height: 80px;
+    border-radius: 50%;
+    border: none;
+    background: orchid;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    margin: 20px;
+}
+
+#answers{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#continuebutton{
+    margin-top: 20px;
+}
